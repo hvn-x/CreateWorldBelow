@@ -1,9 +1,32 @@
+# License
+
+---
+
+## Modpack Usage
+
+I (hvn) hereby grant permission, free of charge, regardless of statements below, to include this mod jar **UNMODIFIED** inside of modpacks.
+
+---
+
+## Assets License (ARR)
+
+All Rights Reserved
+
+Copyright (c) hvn
+
+This license covers everything inside of the following directories
+
+`./src/main/resources/assets/`
+
+---
+
+## Code License (MIT)
+
+Any other files are covered under the MIT License.
+
 MIT License
 
-Copyright (c) 2023 NeoForged project
-
-This license applies to the template files as supplied by github.com/NeoForged/MDK
-
+Copyright (c) hvn
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
