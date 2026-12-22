@@ -12,11 +12,27 @@
 
 ---
 
+<h2> Description </h2>
+
+
 Create: The World Below or just World Below is a Create mod addon that aims to provide more uses to the deepslate layer of the overworld.
 
-Currently, World Below is being served as an MVR (Minimum Viable Release). Now, you may be asking why I'm publishing it as an MVR. I'm still learning Java and while I can add simple items, blocks, recipes, and add to tags, I still have a ways to go. I struggle with being *overambitious* on my projects, this causes me to start projects and never finish them. I don't like doing that, so I'm trying a new style of mod development.
+World Below currently adds 4 obtainable items, 1 fluid, and 3 obtainable blocks. There is a 5th  item, however it's obtainment is disabled as of now, a config for this may be added. The deepslate casing does not have every use of a regular casing as of now but I am working on adding that. Every texture is derived from an existing item in Vanilla or Create, I am planning on making them more unique in the future.
 
-I'm hoping to actually commit myself to this addon and provide more content as time goes on while simultaneously improving my skills necessary for Minecraft modding.
+World Below does not have any ponder scenes currently but that will come with more complex mechanics. All items have JEI/EMI recipes.
+
+---
+
+<h2> Well what <i>is</i> planned? </h2>
+
+- Connected Textures
+- Deepslate Variants of Create Machines
+- More Original Textures
+- Unique Ore/Resource Generation
+- Additional Machines (Unsure)
+
+<h6>
+All additions listed above are subject to change, modification, or even <i>removal</i>. Treat this as an outline, not a guarantee.
 
 ---
 
