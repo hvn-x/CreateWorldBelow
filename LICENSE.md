@@ -1,7 +1,5 @@
 # License
 
----
-
 ## Modpack Usage
 
 I (hvn) hereby grant permission, free of charge, regardless of statements below, to include this mod jar **UNMODIFIED** inside of modpacks.
