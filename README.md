@@ -1,8 +1,10 @@
 <p align="center"><img src="./src/main/resources/icon.gif" alt="logo" width="200"></p>
-<center>
-<h1>Create: The World Below</h1>
-<h3>Reclaim What The Sculk Took</h3>
-</center>
+<h1 align="center">Create: The World Below</h1>
+<h3 align="center">Reclaim What The Sculk Took</h3>
+<h4 align="center">
+<img src="https://img.shields.io/modrinth/dt/worldbelow?logo=modrinth&label=Downloads&suffix=%20&style=flat&color=1e1e1e&labelColor=5CA424&logoColor=000">
+<img src="https://img.shields.io/curseforge/dt/1892631?logo=curseforge&label=Downloads&suffix=%20&style=flat&color=1e1e1e&labelColor=F16436&logoColor=000">
+</h4>
 
 ---
 
@@ -14,6 +16,6 @@ I'm hoping to actually commit myself to this addon and provide more content as t
 
 ---
 
-<center>
-<b>Get the latest version on the <a href="https://github.com/hvn-x/CreateWorldBelow/releases">GitHub</a>, <a href="https://modrinth.com/mod/worldbelow">Modrinth</a>, or <a href="https://www.curseforge.com/minecraft/mc-mods/create-the-world-below">Curseforge</a> pages!</b>
-</center>
+<h4 align="center">
+<b>Get the latest version on the <a href="https://github.com/hvn-x/CreateWorldBelow/releases">GitHub</a>, <a href="https://modrinth.com/mod/worldbelow">Modrinth</a>, or <a href="https://www.curseforge.com/minecraft/mc-mods/create-the-world-below">Curseforge</a> page!</b>
+</h4>
