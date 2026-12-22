@@ -2,10 +2,14 @@
 <h1 align="center">Create: The World Below
 <h3 align="center">Reclaim What The Sculk Took</h3>
 <h4 align="center">
-<img src="https://img.shields.io/modrinth/dt/worldbelow?logo=modrinth&label=Downloads&suffix=%20&style=flat&color=1e1e1e&labelColor=5CA424&logoColor=000">
-<img src="https://img.shields.io/curseforge/dt/1892631?logo=curseforge&label=Downloads&suffix=%20&style=flat&color=1e1e1e&labelColor=F16436&logoColor=000">
+<img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg" height="45">
+<img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg" height="45">
+<img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg" height="45"> <br>
+<img src=".github/assets/neoforge.png" height = "45">
+<img src=".github/assets/create.png" height="45">
 </h4>
 </h1>
+
 ---
 
 Create: The World Below or just World Below is a Create mod addon that aims to provide more uses to the deepslate layer of the overworld.
