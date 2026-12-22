@@ -1,0 +1,69 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:amethyst_shard"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "chance": 80,
+      "id": "minecraft:echo_shard"
+    },
+    {
+      "chance": 20,
+      "id": "minecraft:amethyst_shard"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "worldbelow:incomplete_echo_shard"
+        },
+        {
+          "item": "minecraft:sculk"
+        }
+      ],
+      "results": [
+        {
+          "id": "worldbelow:incomplete_echo_shard"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "worldbelow:incomplete_echo_shard"
+        }
+      ],
+      "results": [
+        {
+          "id": "worldbelow:incomplete_echo_shard"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "worldbelow:incomplete_echo_shard"
+        },
+        {
+          "type": "fluid_stack",
+          "amount": 500,
+          "fluid": "minecraft:water"
+        }
+      ],
+      "results": [
+        {
+          "id": "worldbelow:incomplete_echo_shard"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "worldbelow:incomplete_echo_shard"
+  }
+}

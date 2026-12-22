@@ -1,0 +1,64 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:polished_deepslate"
+  },
+  "loops": 5,
+  "results": [
+    {
+      "chance": 80,
+      "id": "minecraft:disc_fragment_5"
+    },
+    {
+      "chance": 20,
+      "id": "minecraft:sculk"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "worldbelow:incomplete_disc_fragment"
+        }
+      ],
+      "results": [
+        {
+          "id": "worldbelow:incomplete_disc_fragment"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "worldbelow:incomplete_disc_fragment"
+        },
+        {
+          "item": "minecraft:echo_shard"
+        }
+      ],
+      "results": [
+        {
+          "id": "worldbelow:incomplete_disc_fragment"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "worldbelow:incomplete_disc_fragment"
+        }
+      ],
+      "results": [
+        {
+          "id": "wordbelow:incomplete_disc_fragment"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "worldbelow:incomplete_disc_fragment"
+  }
+}

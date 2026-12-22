@@ -1,0 +1,13 @@
+{
+  "type": "worldbelow:soulinfusing",
+  "ingredients": [
+    {
+      "item": "worldbelow:vibrachium"
+    }
+  ],
+  "results": [
+    {
+      "id": "worldbelow:resonance"
+    }
+  ]
+}

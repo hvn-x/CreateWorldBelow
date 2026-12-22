@@ -1,0 +1,13 @@
+{
+  "type": "worldbelow:sculking",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:sculk"
+    }
+  ]
+}

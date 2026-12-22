@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    }
+  ],
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "worldbelow:deepslate_grit"
+    },
+    {
+      "chance": 0.25,
+      "id": "worldbelow:deepslate_grit"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:flint"
+    }
+  ]
+}

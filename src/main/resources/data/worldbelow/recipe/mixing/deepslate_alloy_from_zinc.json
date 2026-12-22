@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "worldbelow:deepslate_grit"
+    },
+    {
+      "item": "worldbelow:deepslate_grit"
+    },
+    {
+      "tag": "c:nuggets/zinc"
+    }
+  ],
+  "results": [
+    {
+      "id": "worldbelow:deepslate_alloy"
+    }
+  ]
+}

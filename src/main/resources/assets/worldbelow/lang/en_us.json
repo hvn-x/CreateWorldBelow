@@ -1,0 +1,23 @@
+{
+  "itemGroup.worldbelow": "Create: The World Below",
+  "item.worldbelow.deepslate_grit": "Deepslate Grit",
+  "item.worldbelow.deepslate_alloy": "Deepslate Alloy",
+  "item.worldbelow.incomplete_echo_shard": "Incomplete Echo Shard",
+  "item.worldbelow.incomplete_disc_fragment": "Incomplete Disc Fragment",
+  "item.worldbelow.ichor_bucket": "Ichor Bucket",
+  "item.worldbelow.raw_vibrachio": "Raw Vibrachio",
+  "item.worldbelow.vibrachium": "Vibrachium",
+  "item.worldbelow.resonance": "Resonance",
+  "block.worldbelow.vibrachio_ore": "Vibrachio Ore",
+  "block.worldbelow.deepslate_alloy_block": "Block of Deepslate Alloy",
+  "block.worldbelow.deepslate_casing": "Deepslate Casing",
+  "fluid.worldbelow.ichor": "Ichor",
+
+  "deeperandslatier.configuration.title": "Create: Deeper & Slatier Configs",
+  "deeperandslatier.configuration.section.deeperandslatier.common.toml": "Create: Deeper & Slatier Configs",
+  "deeperandslatier.configuration.section.deeperandslatier.common.toml.title": "Create: Deeper & Slatier Configs",
+  "deeperandslatier.configuration.items": "Item List",
+  "deeperandslatier.configuration.logDirtBlock": "Log Dirt Block",
+  "deeperandslatier.configuration.magicNumberIntroduction": "Magic Number Text",
+  "deeperandslatier.configuration.magicNumber": "Magic Number"
+}
