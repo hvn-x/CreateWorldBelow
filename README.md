@@ -5,8 +5,8 @@
 <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg" height="45">
 <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg" height="45">
 <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg" height="45"> <br>
-<img src=".github/assets/neoforge.png" height = "45">
-<img src=".github/assets/create.png" height="45">
+<img src="https://raw.githubusercontent.com/hvn-x/CreateWorldBelow/refs/heads/main/.github/assets/neoforge.png" height = "45">
+<img src="https://raw.githubusercontent.com/hvn-x/CreateWorldBelow/refs/heads/main/.github/assets/create.png" height="45">
 </h4>
 </h1>
 
